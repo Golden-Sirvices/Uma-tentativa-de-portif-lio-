@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Jogos - Vitor</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#000;--text:#fff;--accent:#00ff88}
+    body{margin:0;font-family:'Poppins',sans-serif;background:#000;color:var(--text)}
+    header{text-align:center;padding:24px;background:linear-gradient(90deg,rgba(0,255,136,0.1),transparent)}
+    h1{color:var(--accent);text-shadow:0 0 12px rgba(0,255,136,0.5)}
+    nav{display:flex;justify-content:center;gap:12px;padding:10px}
+    nav a{color:var(--text);text-decoration:none;padding:8px 14px;border-radius:8px}
+    nav a:hover{background:rgba(0,255,136,0.1)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;max-width:1000px;margin:30px auto;padding:10px}
+    .card{background:#0d0d0d;padding:10px;border-radius:10px;text-align:center;box-shadow:0 0 25px rgba(0,255,136,0.1)}
+    .card img{width:100%;border-radius:8px}
+    .card h3{color:var(--accent)}
+    footer{text-align:center;padding:18px;border-top:1px solid rgba(0,255,136,0.3)}
+  </style>
+</head>
+<body>
+  <header><h1>Jogos</h1></header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="Primeia.copia.html">Primeira</a>
+    <a href="Calculadora.copia.html">Calculadora</a>
+    <a href="naves.copia.html">Espaço</a>
+  </nav>
+  <main class="grid">
+    <div class="card"><img src="https://i.scdn.co/image/ab67616d0000b273dcbca161a7787a3fe0cb429c"><h3>Hollow Knight</h3></div>
+    <div class="card"><img src="https://static.wikia.nocookie.net/hades_gamepedia_en/images/a/a0/Hades_Pack_Art.png/revision/latest?cb=20181213192439"><h3>Hades</h3></div>
+    <div class="card"><img src="https://static.wikia.nocookie.net/devilmaycry/images/3/31/DMC5_Base_game.png/revision/latest?cb=20190325010814"><h3>Devil May Cry 5</h3></div>
+  </main>
+  <footer><p>Desenvolvido por Vitor Chaves</p></footer>
+</body>
+</html>

@@ -1,0 +1,118 @@
+:root {
+  --bg:#0b0b0b;
+  --card:#0f1413;
+  --text:#ffffff;
+  --muted:#9aa0a6;
+  --accent:#00ff88;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(180deg, var(--bg), #080808);
+  color: var(--text);
+}
+
+/* ===== HEADER ===== */
+.site-header {
+  text-align: center;
+  padding: 50px 20px;
+  background: linear-gradient(90deg, rgba(0,255,136,0.05), rgba(0,255,136,0.02));
+}
+
+.site-header h1 {
+  color: var(--accent);
+  font-size: 2.8rem;
+  text-shadow: 0 0 15px rgba(0,255,136,0.5);
+}
+
+/* ===== BANNER ===== */
+.banner {
+  position: relative;
+  height: 380px;
+  background-image: url("https://tm.ibxk.com.br/2025/10/07/game_pass_ultimate_reajuste_adiado_08da3bf8a7.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.banner .overlay {
+  background: rgba(0,0,0,0.6);
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid rgba(0,255,136,0.3);
+  box-shadow: 0 0 30px rgba(0,255,136,0.2);
+}
+
+.banner h2 {
+  font-size: 2rem;
+  color: var(--accent);
+  text-shadow: 0 0 15px rgba(0,255,136,0.5);
+}
+
+.banner p {
+  color: var(--text);
+  margin-top: 10px;
+  font-size: 1.1rem;
+}
+
+/* ===== MENU ===== */
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding: 12px 20px;
+}
+
+.menu a {
+  color: var(--text);
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.menu a:hover {
+  box-shadow: 0 0 12px rgba(0,255,136,0.6);
+  background: rgba(0,255,136,0.1);
+}
+
+/* ===== CARDS E LAYOUT ===== */
+.row {
+  display: flex;
+  gap: 20px;
+  padding: 28px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.leftcolumn { flex: 3; }
+.rightcolumn { flex: 1; }
+
+.card {
+  background: linear-gradient(180deg, var(--card), #0b0f0e);
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid rgba(0,255,136,0.2);
+  box-shadow: 0 0 25px rgba(0,255,136,0.1);
+  margin-bottom: 20px;
+}
+
+.card h2 {
+  color: var(--accent);
+  text-shadow: 0 0 10px rgba(0,255,136,0.5);
+}
+
+/* ===== FOOTER ===== */
+.site-footer {
+  text-align: center;
+  padding: 20px;
+  background: #000;
+  border-top: 1px solid rgba(0,255,136,0.3);
+}

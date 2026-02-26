@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Primeira Atividade - Vitor</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0b0b;
+      --text:#fff;
+      --accent:#00ff88;
+    }
+
+    body{
+      margin:0;
+      font-family:'Poppins',sans-serif;
+      background:var(--bg);
+      color:var(--text);
+    }
+
+    header{
+      padding:28px;
+      text-align:center;
+      background:linear-gradient(90deg, rgba(0,255,136,0.1), transparent);
+    }
+
+    h1{
+      color:var(--accent);
+      text-shadow:0 0 12px rgba(0,255,136,0.5);
+    }
+
+    nav{
+      display:flex;
+      gap:12px;
+      justify-content:center;
+      padding:10px;
+    }
+
+    nav a{
+      color:var(--text);
+      text-decoration:none;
+      padding:8px 14px;
+      border-radius:8px;
+    }
+
+    nav a:hover{
+      background:rgba(0,255,136,0.1);
+    }
+
+    .content{
+      max-width:900px;
+      margin:20px auto;
+      padding:18px;
+      background:#0d0d0d;
+      border-radius:10px;
+      border:1px solid rgba(0,255,136,0.3);
+    }
+
+    .products{
+      display:flex;
+      flex-wrap:wrap;
+      gap:20px;
+      justify-content:center;
+      margin-top:20px;
+    }
+
+    .product{
+      background:#121212;
+      border:1px solid rgba(0,255,136,0.3);
+      border-radius:12px;
+      padding:12px;
+      width:200px;
+      text-align:center;
+      transition:0.3s;
+    }
+
+    .product:hover{
+      box-shadow:0 0 12px var(--accent);
+    }
+
+    .product img{
+      width:100%;
+      border-radius:10px;
+      margin-bottom:10px;
+    }
+
+    .product h3{
+      margin:8px 0;
+      color:var(--accent);
+      font-size:18px;
+    }
+
+    .product p{
+      font-size:14px;
+      line-height:1.4;
+    }
+
+    footer{
+      text-align:center;
+      padding:18px;
+      border-top:1px solid rgba(0,255,136,0.3);
+      margin-top:20px;
+    }
+  </style>
+</head>
+<body>
+  <header><h1>GAME-STUDIO</h1></header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="Calculadora.copia.html">Calculadora</a>
+    <a href="jogos.copia.html">Jogos</a>
+    <a href="naves.copia.html">Espaço</a>
+  </nav>
+  <main class="content">
+    <h2>Produtos em Destaque</h2>
+    <div class="products">
+      <div class="product">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_646932-MLA91958667049_092025-O.webp" alt="Xbox Series X">
+        <h3>Xbox Series X</h3>
+        <p>Console de última geração da Microsoft, com gráficos 4K, SSD ultra-rápido e design elegante em preto.</p>
+      </div>
+      <div class="product">
+        <img src="https://www.melhorescartoes.com.br/wp-content/uploads/2024/09/ps5-pro-capa-final.jpg" alt="PlayStation 5">
+        <h3>PlayStation 5</h3>
+        <p>Console da Sony com controle DualSense inovador, jogos exclusivos e tecnologia de ray tracing.</p>
+      </div>
+      <div class="product">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_DQN-8MOatqORbbis8SptV4bdHD0fp1wswQ&s" alt="Nintendo Switch">
+        <h3>Nintendo Switch 2</h3>
+        <p>Console híbrido da Nintendo, portátil ou de mesa, com biblioteca de jogos icônicos e divertidos.</p>
+      </div>
+      <div class="product">
+        <img src="https://cdn.akamai.steamstatic.com/steamdeck/images/video/overview_oled.jpg" alt="Steam Deck">
+        <h3>Steam Deck</h3>
+        <p>Console portátil da Valve que permite rodar jogos de PC, compatível com Steam e com alto desempenho.</p>
+      </div>
+    </div>
+  </main>
+  <footer><p>Desenvolvido por Vitor Chaves</p></footer>
+</body>
+</html>
